@@ -7,6 +7,8 @@ One word for your Wi-Fi speed right now, plus a short note:
 
 > Morse — even the dots are buffering.
 
+The entry is a single word ("Morse") followed by a five-word note, 36 characters in total (plus a trailing newline when written to `entry.txt`).
+
 ## Run it
 
 ```sh
